@@ -1,1 +1,1 @@
-blub
+In this folder, we collect the weekly update summarizing changes to HydroGym of the past week.
