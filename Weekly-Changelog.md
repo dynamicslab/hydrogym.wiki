@@ -8,3 +8,5 @@
 * (@ludgerpaehler) Checkpoints have been refactored to live in their own [HuggingFace Dataset](https://huggingface.co/datasets/dynamicslab/hydrogym-checkpoints)
 * (@jcallaham) Add iterative eigensolvers (shift-invert Arnoldi + Krylov-Schur) in [#176](https://github.com/dynamicslab/hydrogym/pull/176)
 * (@jcallaham) Testing lower-resolution mesh for backwards facing step ([#177](https://github.com/dynamicslab/hydrogym/pull/177))
+
+# 28th of March 2024
